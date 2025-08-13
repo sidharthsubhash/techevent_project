@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechX 2025 - Tech Conference</title>
+    <link rel="stylesheet" href="event.css">
+    <style>
+        .agenda table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 0.95em;
+            background-color: white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+        .agenda th {
+            background-color: #007BFF;
+            color: white;
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        .agenda td {
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+        .agenda tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .agenda tr:nth-child(odd) {
+            background-color: white;
+        }
+        .agenda tr:hover {
+            background-color: #e3f2fd;
+            transition: 0.2s;
+        }
+
+        /* Registration form styles */
+        .registration {
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .registration h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #007BFF;
+        }
+        .registration label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .registration input, 
+        .registration select, 
+        .registration textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .registration button {
+            background-color: #007BFF;
+            color: white;
+            padding: 12px 20px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        .registration button:hover {
+            background-color: #0056b3;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<header class="hero">
+    <div class="hero-content">
+        <h1>TechX 2025</h1>
+        <p class="event-details">March 10–12, 2025 -  Bengaluru, India</p><br>
+        <a href="#registration-form" class="btn">Register Now</a>
+    </div>
+</header>
+
+<!-- Speakers Section -->
+<section class="speakers" id="speakers">
+    <h2>Meet Our Speakers</h2>
+    <div class="speaker-grid">
+        <div class="speaker-card">
+            <img src="john.png" alt="Speaker 1">
+            <h3>John Doe</h3>
+            <p>AI Researcher at TechCorp</p>
+        </div>
+        <div class="speaker-card">
+            <img src="janet1.png" alt="Speaker 2">
+            <h3>Janet Smith</h3>
+            <p>Cloud Architect at SkyNet</p>
+        </div>
+        <div class="speaker-card">
+            <img src="lee.png" alt="Speaker 3">
+            <h3>Michael Lee</h3>
+            <p>CTO at NextGen Systems</p>
+        </div>
+        <div class="speaker-card">
+            <img src="sarah.png" alt="Speaker 4">
+            <h3>Sarah Johnson</h3>
+            <p>Cybersecurity Expert</p>
+        </div>
+    </div>
+</section>
+
+<!-- Agenda Section -->
+<section class="agenda" id="agenda">
+    <h2>Event Agenda</h2>
+    <!-- Day 1 -->
+    <h3>Day 1 — Keynotes & AI Workshops (March 10)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Topic</th>
+                <th>Speaker</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>09:00–11:00</td>
+                <td>Scaling Transformer Inference on Edge GPUs</td>
+                <td>John Doe</td>
+            </tr>
+            <tr>
+                <td>11:00–13:00</td>
+                <td>Fine-tuning LLMs with LoRA and QLoRA</td>
+                <td>Janet Smith</td>
+            </tr>
+            <tr>
+                <td>13:00–15:00</td>
+                <td>Responsible AI Evaluation and Red-Teaming</td>
+                <td>Sarah Johnson</td>
+            </tr>
+        </tbody>
+    </table>
+    <!-- Day 2 -->
+    <h3>Day 2 — Cloud Computing & Networking (March 11)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Topic</th>
+                <th>Speaker</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>09:00–11:00</td>
+                <td>Designing Cloud-Native Microservices with Kubernetes</td>
+                <td>Michael Lee</td>
+            </tr>
+            <tr>
+                <td>11:00–13:00</td>
+                <td>OpenTelemetry Tracing and Metrics at Scale</td>
+                <td>Janet Smith</td>
+            </tr>
+            <tr>
+                <td>13:00–15:00</td>
+                <td>Service Mesh Fundamentals with Istio</td>
+                <td>John Doe</td>
+            </tr>
+        </tbody>
+    </table>
+    <!-- Day 3 -->
+    <h3>Day 3 — Cybersecurity & Closing (March 12)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Topic</th>
+                <th>Speaker</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>09:00–11:00</td>
+                <td>Zero-Trust Architecture: Implementation Patterns</td>
+                <td>Sarah Johnson</td>
+            </tr>
+            <tr>
+                <td>11:00–13:00</td>
+                <td>Supply Chain Security: SBOMs, Signing, Provenance</td>
+                <td>Michael Lee</td>
+            </tr>
+            <tr>
+                <td>13:00–15:00</td>
+                <td>Incident Response Playbooks and Purple Teaming</td>
+                <td>Sarah Johnson</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- Ticket Info -->
+<section class="tickets" id="tickets">
+    <h2>Tickets</h2>
+    <p>Early Bird: ₹1500 - Regular: ₹2000</p>
+    <a href="#registration-form" class="btn">Register Now</a>
+</section>
+
+<!-- Registration Form -->
+<section id="registration-form">
+    <div class="registration">
+        <h2>Register for TechX 2025</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="ticket">Ticket Type</label>
+            <select id="ticket" name="ticket" required>
+                <option value="">Select Ticket Type</option>
+                <option value="early">Early Bird - ₹1500</option>
+                <option value="regular">Regular - ₹2000</option>
+            </select>
+
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" name="notes" rows="3"></textarea>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </div>
+</section>
+
+<!-- Venue Section -->
+<section class="venue" id="venue">
+    <h2>Venue</h2>
+    <p>Christ University, Bengaluru, Karnataka</p>
+    <img src="map.png" alt="Map to Venue">
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="sponsors">
+        <img src="C:\Users\hp\OneDrive\Documents\sponsor1.png" alt="Sponsor Logo">
+        <img src="C:\Users\hp\OneDrive\Documents\sponsor2.png" alt="Sponsor Logo">
+    </div>
+    <p>Contact: info@techx2025.com | +91 98765 43210</p>
+    <p>&copy; 2025 TechX Conference</p>
+</footer>
+
+</body>
+</html>
